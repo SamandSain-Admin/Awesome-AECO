@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "week": "2026-W53",
- "generated_at": "2026-12-30T08:04:20Z",
+ "generated_at": "2026-12-30T08:06:11Z",
  "entries": {
   "3d-city-database": {
    "name": "3D City Database",
@@ -169,6 +169,12 @@
    "name": "ArchSight AIOS",
    "category": "AI & Automation for AECO",
    "stars": 41,
+   "archived": false
+  },
+  "arqd-render": {
+   "name": "arQd Render",
+   "category": "ArchViz & Rendering",
+   "stars": null,
    "archived": false
   },
   "atesen-tool-sets-for-bluebeam-revu": {
@@ -402,7 +408,7 @@
   "blender-skills": {
    "name": "Blender Skills",
    "category": "ArchViz & Rendering",
-   "stars": 8389,
+   "stars": 8391,
    "archived": false
   },
   "blendergis": {
@@ -510,7 +516,7 @@
   "cadquery": {
    "name": "CadQuery",
    "category": "CAD (Computer-Aided Design)",
-   "stars": 6512,
+   "stars": 6513,
    "archived": false
   },
   "calc": {
@@ -667,6 +673,12 @@
    "name": "Construction Schedule Dataset (Cambridge)",
    "category": "Sample Models & Datasets",
    "stars": null,
+   "archived": false
+  },
+  "construction-site-templates": {
+   "name": "Construction site templates",
+   "category": "Project Management & Scheduling",
+   "stars": 0,
    "archived": false
   },
   "contrat-io": {
@@ -1044,7 +1056,7 @@
   "freecad": {
    "name": "FreeCAD",
    "category": "CAD (Computer-Aided Design)",
-   "stars": 37162,
+   "stars": 37163,
    "archived": false
   },
   "freecad-ai": {
@@ -2749,6 +2761,12 @@
    "name": "xerparser",
    "category": "Project Management & Scheduling",
    "stars": 38,
+   "archived": false
+  },
+  "xiaoer-omia": {
+   "name": "Xiaoer Omia",
+   "category": "CAD (Computer-Aided Design)",
+   "stars": null,
    "archived": false
   },
   "zea-4d-schedule-viewer": {
