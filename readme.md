@@ -483,6 +483,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Local Mac/Windows viewer for 2D DWG/DXF (layers, vector PDF), STEP, SKP, Rhino, GH, Blender & CDR without uploads; 5 shared pro files free, $19.90 once.
   *Website: [xiaoeromia.com](https://xiaoeromia.com/dwg-viewer)*
 
+- **dxf-preflight**
+  This offline Python CLI checks ASCII DXF drawings for open contours and duplicate cuts before laser cutting, CNC routing or waterjet cutting.
+  *GitHub: [1Elona/dxf-preflight](https://github.com/1Elona/dxf-preflight)*
+
 ## Revit Plugins & Extensions
 
 - **pyRevit**
