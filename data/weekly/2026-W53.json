@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "week": "2026-W53",
- "generated_at": "2026-12-30T08:06:11Z",
+ "generated_at": "2026-12-30T08:10:39Z",
  "entries": {
   "3d-city-database": {
    "name": "3D City Database",
@@ -402,13 +402,13 @@
   "blender-mcp": {
    "name": "Blender MCP",
    "category": "ArchViz & Rendering",
-   "stars": 42512,
+   "stars": 42515,
    "archived": false
   },
   "blender-skills": {
    "name": "Blender Skills",
    "category": "ArchViz & Rendering",
-   "stars": 8391,
+   "stars": 8392,
    "archived": false
   },
   "blendergis": {
@@ -855,6 +855,12 @@
    "stars": 565,
    "archived": false
   },
+  "dxf-preflight": {
+   "name": "dxf-preflight",
+   "category": "CAD (Computer-Aided Design)",
+   "stars": 0,
+   "archived": false
+  },
   "dxf-viewer": {
    "name": "dxf-viewer",
    "category": "CAD (Computer-Aided Design)",
@@ -972,7 +978,7 @@
   "erpnext": {
    "name": "ERPNext",
    "category": "Open-Source ERP & Business Operations",
-   "stars": 42629,
+   "stars": 42630,
    "archived": false
   },
   "estimatorsuite": {

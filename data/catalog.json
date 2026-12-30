@@ -1,14 +1,14 @@
 {
   "schema_version": 3,
   "tool_schema": "https://awesome-aeco.org/schemas/tool/v0.1.json",
-  "generated_at": "2026-12-30T08:06:11Z",
+  "generated_at": "2026-12-30T08:10:39Z",
   "source": "https://github.com/awesome-aeco/Awesome-AECO/blob/main/readme.md",
   "license": "CC-BY-4.0",
   "stats": {
-    "total_entries": 466,
+    "total_entries": 467,
     "categories": 18,
-    "github_repos": 376,
-    "enriched_repos": 376,
+    "github_repos": 377,
+    "enriched_repos": 377,
     "archived_repos": 0,
     "profiled_entries": 9,
     "fetch_errors": 0
@@ -849,7 +849,7 @@
         "full_name": "LTplus-AG/ifc-lite",
         "stars": 559,
         "forks": 147,
-        "open_issues": 92,
+        "open_issues": 93,
         "language": "TypeScript",
         "license": "MPL-2.0",
         "topics": [
@@ -869,7 +869,7 @@
           "webgpu"
         ],
         "archived": false,
-        "pushed_at": "2026-12-30T08:00:38Z",
+        "pushed_at": "2026-12-30T08:07:12Z",
         "default_branch": "main",
         "homepage": "https://ifclite.dev",
         "license_url": "https://github.com/LTplus-AG/ifc-lite/blob/main/LICENSE",
@@ -2423,7 +2423,7 @@
         "full_name": "permitzip/mutinybim",
         "stars": 253,
         "forks": 83,
-        "open_issues": 325,
+        "open_issues": 324,
         "language": "TypeScript",
         "license": "Apache-2.0",
         "topics": [
@@ -2437,7 +2437,7 @@
           "typescript"
         ],
         "archived": false,
-        "pushed_at": "2026-12-30T07:59:42Z",
+        "pushed_at": "2026-12-30T08:09:37Z",
         "default_branch": "main",
         "homepage": "https://mutinybim.com",
         "license_url": "https://github.com/permitzip/mutinybim/blob/main/LICENSE",
@@ -2815,8 +2815,8 @@
         "homepage": "https://www.freecad.org",
         "license_url": "https://github.com/FreeCAD/FreeCAD/blob/main/LICENSE",
         "error": null,
-        "stars_prev": 37162,
-        "stars_delta": 1
+        "stars_prev": 37163,
+        "stars_delta": 0
       },
       "license": "LGPL-2.1",
       "license_spdx": "LGPL-2.1",
@@ -3097,8 +3097,8 @@
         "homepage": "https://cadquery.org",
         "license_url": "https://github.com/CadQuery/cadquery/blob/master/LICENSE",
         "error": null,
-        "stars_prev": 6512,
-        "stars_delta": 1
+        "stars_prev": 6513,
+        "stars_delta": 0
       },
       "license": "Apache-2.0",
       "license_spdx": "Apache-2.0",
@@ -3125,7 +3125,7 @@
         "full_name": "ChanMeng666/archlang",
         "stars": 490,
         "forks": 52,
-        "open_issues": 15,
+        "open_issues": 8,
         "language": "TypeScript",
         "license": "MIT",
         "topics": [
@@ -3151,7 +3151,7 @@
           "typescript"
         ],
         "archived": false,
-        "pushed_at": "2026-12-30T08:05:13Z",
+        "pushed_at": "2026-12-30T08:08:58Z",
         "default_branch": "main",
         "homepage": "https://archlang.uk/",
         "license_url": "https://github.com/ChanMeng666/archlang/blob/main/LICENSE",
@@ -3250,7 +3250,7 @@
         "full_name": "Open-Cascade-SAS/OCCT",
         "stars": 3368,
         "forks": 820,
-        "open_issues": 442,
+        "open_issues": 444,
         "language": "C++",
         "license": "LGPL-2.1",
         "topics": [
@@ -3463,7 +3463,7 @@
         "full_name": "LibreDWG/libredwg",
         "stars": 1745,
         "forks": 411,
-        "open_issues": 30,
+        "open_issues": 29,
         "language": "C",
         "license": "GPL-3.0",
         "topics": [
@@ -3471,7 +3471,7 @@
           "dwg"
         ],
         "archived": false,
-        "pushed_at": "2026-12-30T08:04:27Z",
+        "pushed_at": "2026-12-30T08:09:42Z",
         "default_branch": "master",
         "homepage": "https://savannah.gnu.org/projects/libredwg/",
         "license_url": "https://github.com/LibreDWG/libredwg/blob/master/COPYING",
@@ -4768,12 +4768,12 @@
         "full_name": "elalish/manifold",
         "stars": 2592,
         "forks": 330,
-        "open_issues": 54,
+        "open_issues": 53,
         "language": "C++",
         "license": "Apache-2.0",
         "topics": [],
         "archived": false,
-        "pushed_at": "2026-12-30T07:16:15Z",
+        "pushed_at": "2026-12-30T08:06:46Z",
         "default_branch": "master",
         "homepage": null,
         "license_url": "https://github.com/elalish/manifold/blob/master/LICENSE",
@@ -5084,6 +5084,60 @@
       "license_url": null,
       "license_note": null,
       "license_source": null,
+      "profile": null,
+      "is_new": false
+    },
+    {
+      "id": "dxf-preflight",
+      "name": "dxf-preflight",
+      "category": "CAD (Computer-Aided Design)",
+      "description": "This offline Python CLI checks ASCII DXF drawings for open contours and duplicate cuts before laser cutting, CNC routing or waterjet cutting.",
+      "website": null,
+      "github_url": "https://github.com/1Elona/dxf-preflight",
+      "github_repo": "1Elona/dxf-preflight",
+      "github_subpath": null,
+      "tags": [
+        "DWG/DXF",
+        "CAD"
+      ],
+      "github": {
+        "full_name": "1Elona/dxf-preflight",
+        "stars": 0,
+        "forks": 0,
+        "open_issues": 0,
+        "language": "Python",
+        "license": "MIT",
+        "topics": [
+          "cad",
+          "cam",
+          "cli",
+          "cnc",
+          "dxf",
+          "laser-cutting",
+          "linter",
+          "manufacturing",
+          "preflight",
+          "python",
+          "python-cli",
+          "sheet-metal",
+          "svg",
+          "waterjet",
+          "zero-dependencies"
+        ],
+        "archived": false,
+        "pushed_at": "2026-12-30T05:04:32Z",
+        "default_branch": "main",
+        "homepage": "https://lab.2love41.me/",
+        "license_url": "https://github.com/1Elona/dxf-preflight/blob/main/LICENSE",
+        "error": null,
+        "stars_prev": null,
+        "stars_delta": null
+      },
+      "license": "MIT",
+      "license_spdx": "MIT",
+      "license_url": "https://github.com/1Elona/dxf-preflight/blob/main/LICENSE",
+      "license_note": null,
+      "license_source": "github",
       "profile": null,
       "is_new": true
     },
@@ -9846,7 +9900,7 @@
         "full_name": "home-assistant/core",
         "stars": 93443,
         "forks": 39606,
-        "open_issues": 4140,
+        "open_issues": 4141,
         "language": "Python",
         "license": "Apache-2.0",
         "topics": [
@@ -10929,7 +10983,7 @@
       ],
       "github": {
         "full_name": "ahujasid/mcp-for-blender",
-        "stars": 42512,
+        "stars": 42515,
         "forks": 4051,
         "open_issues": 106,
         "language": "Python",
@@ -10954,7 +11008,7 @@
         "license_url": "https://github.com/ahujasid/mcp-for-blender/blob/main/LICENSE",
         "error": null,
         "stars_prev": 42512,
-        "stars_delta": 0
+        "stars_delta": 3
       },
       "license": "GPL-3.0",
       "license_spdx": "GPL-3.0",
@@ -10979,7 +11033,7 @@
       ],
       "github": {
         "full_name": "EL4CTEO/blender-skills",
-        "stars": 8391,
+        "stars": 8392,
         "forks": 710,
         "open_issues": 8,
         "language": "Python",
@@ -11010,8 +11064,8 @@
         "homepage": null,
         "license_url": "https://github.com/EL4CTEO/blender-skills/blob/main/LICENSE",
         "error": null,
-        "stars_prev": 8389,
-        "stars_delta": 2
+        "stars_prev": 8391,
+        "stars_delta": 1
       },
       "license": "MIT",
       "license_spdx": "MIT",
@@ -11103,7 +11157,7 @@
       "license_note": null,
       "license_source": null,
       "profile": null,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "ros-2-robot-operating-system",
@@ -14293,7 +14347,7 @@
         "full_name": "opengeos/GeoLibre",
         "stars": 9484,
         "forks": 1111,
-        "open_issues": 11,
+        "open_issues": 12,
         "language": "TypeScript",
         "license": "MIT",
         "topics": [
@@ -14309,7 +14363,7 @@
           "tauri-app"
         ],
         "archived": false,
-        "pushed_at": "2026-12-30T08:05:18Z",
+        "pushed_at": "2026-12-30T08:08:54Z",
         "default_branch": "main",
         "homepage": "https://geolibre.app",
         "license_url": "https://github.com/opengeos/GeoLibre/blob/main/LICENSE",
@@ -15540,7 +15594,7 @@
         "full_name": "OpenAEC-Foundation/open-pdf-studio",
         "stars": 1618,
         "forks": 185,
-        "open_issues": 103,
+        "open_issues": 104,
         "language": "JavaScript",
         "license": "LGPL-3.0",
         "topics": [
@@ -16827,7 +16881,7 @@
           "work-management"
         ],
         "archived": false,
-        "pushed_at": "2026-12-30T07:38:10Z",
+        "pushed_at": "2026-12-30T08:07:14Z",
         "default_branch": "preview",
         "homepage": "http://plane.so",
         "license_url": "https://github.com/makeplane/plane/blob/preview/LICENSE.txt",
@@ -17086,8 +17140,8 @@
         "homepage": "https://oskaton.com/en/",
         "license_url": "https://github.com/OndrejKnedla/construction-site-templates/blob/main/LICENSE",
         "error": null,
-        "stars_prev": null,
-        "stars_delta": null
+        "stars_prev": 0,
+        "stars_delta": 0
       },
       "license": "CC-BY-4.0",
       "license_spdx": "CC-BY-4.0",
@@ -17095,7 +17149,7 @@
       "license_note": null,
       "license_source": "github",
       "profile": null,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "bidwright",
@@ -17240,7 +17294,7 @@
           "takeoff"
         ],
         "archived": false,
-        "pushed_at": "2026-12-30T07:56:31Z",
+        "pushed_at": "2026-12-30T08:08:24Z",
         "default_branch": "main",
         "homepage": "https://openconstructionerp.com",
         "license_url": "https://github.com/datadrivenconstruction/OpenConstructionERP/blob/main/LICENSE",
@@ -17731,7 +17785,7 @@
         "full_name": "OpenAEC-Foundation/open-calc-studio",
         "stars": 50,
         "forks": 17,
-        "open_issues": 36,
+        "open_issues": 37,
         "language": "TypeScript",
         "license": "LGPL-3.0",
         "topics": [],
@@ -18729,7 +18783,7 @@
       "tags": [],
       "github": {
         "full_name": "frappe/erpnext",
-        "stars": 42629,
+        "stars": 42630,
         "forks": 13953,
         "open_issues": 1687,
         "language": "Python",
@@ -18759,7 +18813,7 @@
         "license_url": "https://github.com/frappe/erpnext/blob/develop/license.txt",
         "error": null,
         "stars_prev": 42629,
-        "stars_delta": 0
+        "stars_delta": 1
       },
       "license": "GPL-3.0",
       "license_spdx": "GPL-3.0",
