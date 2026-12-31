@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "week": "2026-W53",
- "generated_at": "2026-12-31T06:18:24Z",
+ "generated_at": "2026-12-31T06:19:20Z",
  "entries": {
   "3d-city-database": {
    "name": "3D City Database",
@@ -1999,6 +1999,12 @@
    "name": "Pascal Editor",
    "category": "CAD (Computer-Aided Design)",
    "stars": 27128,
+   "archived": false
+  },
+  "payappcheck": {
+   "name": "PayAppCheck",
+   "category": "Cost Estimation & Quantity Takeoff",
+   "stars": null,
    "archived": false
   },
   "pdal": {

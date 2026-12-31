@@ -1,11 +1,11 @@
 {
   "schema_version": 3,
   "tool_schema": "https://awesome-aeco.org/schemas/tool/v0.1.json",
-  "generated_at": "2026-12-31T06:18:24Z",
+  "generated_at": "2026-12-31T06:19:20Z",
   "source": "https://github.com/awesome-aeco/Awesome-AECO/blob/main/readme.md",
   "license": "CC-BY-4.0",
   "stats": {
-    "total_entries": 470,
+    "total_entries": 471,
     "categories": 18,
     "github_repos": 377,
     "enriched_repos": 377,
@@ -869,7 +869,7 @@
           "webgpu"
         ],
         "archived": false,
-        "pushed_at": "2026-12-31T06:15:47Z",
+        "pushed_at": "2026-12-31T06:18:02Z",
         "default_branch": "main",
         "homepage": "https://ifclite.dev",
         "license_url": "https://github.com/LTplus-AG/ifc-lite/blob/main/LICENSE",
@@ -2899,7 +2899,7 @@
         "full_name": "LibreCAD/LibreCAD",
         "stars": 6779,
         "forks": 1373,
-        "open_issues": 501,
+        "open_issues": 498,
         "language": "C++",
         "license": null,
         "topics": [
@@ -2911,7 +2911,7 @@
           "qt"
         ],
         "archived": false,
-        "pushed_at": "2026-12-31T05:24:33Z",
+        "pushed_at": "2026-12-31T06:18:21Z",
         "default_branch": "master",
         "homepage": "http://librecad.org/",
         "license_url": "https://github.com/LibreCAD/LibreCAD/blob/master/LICENSE",
@@ -2980,7 +2980,7 @@
         "full_name": "openscad/openscad",
         "stars": 11083,
         "forks": 1824,
-        "open_issues": 843,
+        "open_issues": 844,
         "language": "C++",
         "license": null,
         "topics": [
@@ -5198,8 +5198,8 @@
         "homepage": "https://www.pyrevitlabs.io",
         "license_url": "https://github.com/pyrevitlabs/pyRevit/blob/develop/LICENSE.txt",
         "error": null,
-        "stars_prev": 2169,
-        "stars_delta": 1
+        "stars_prev": 2170,
+        "stars_delta": 0
       },
       "license": "GPL-3.0",
       "license_spdx": "GPL-3.0",
@@ -12805,7 +12805,7 @@
       "github": {
         "full_name": "U-C4N/Autocad-MCP",
         "stars": 774,
-        "forks": 149,
+        "forks": 150,
         "open_issues": 0,
         "language": "Python",
         "license": "MIT",
@@ -13629,8 +13629,8 @@
         "homepage": "https://playcanvas.com",
         "license_url": "https://github.com/playcanvas/engine/blob/main/LICENSE",
         "error": null,
-        "stars_prev": 17665,
-        "stars_delta": 1
+        "stars_prev": 17666,
+        "stars_delta": 0
       },
       "license": "MIT",
       "license_spdx": "MIT",
@@ -13911,8 +13911,8 @@
         "homepage": null,
         "license_url": "https://github.com/sshuair/awesome-gis/blob/master/LICENSE",
         "error": null,
-        "stars_prev": 5681,
-        "stars_delta": 1
+        "stars_prev": 5682,
+        "stars_delta": 0
       },
       "license": "MIT",
       "license_spdx": "MIT",
@@ -18833,6 +18833,27 @@
       "license_note": null,
       "license_source": null,
       "profile": null,
+      "is_new": false
+    },
+    {
+      "id": "payappcheck",
+      "name": "PayAppCheck",
+      "category": "Cost Estimation & Quantity Takeoff",
+      "description": "Makes and checks AIA-style G702/G703 construction pay applications in the browser: subcontractors can fill out and download PDF or Excel forms without an account, while general contractors and owners can upload a PDF, scan, or Excel file to recalculate every line and flag discrepancies. Free to make, download, and send, with paid extras; not affiliated with the AIA.",
+      "website": "https://payappcheck.com/",
+      "github_url": null,
+      "github_repo": null,
+      "github_subpath": null,
+      "tags": [
+        "Cost/BOQ"
+      ],
+      "github": null,
+      "license": null,
+      "license_spdx": null,
+      "license_url": null,
+      "license_note": null,
+      "license_source": null,
+      "profile": null,
       "is_new": true
     },
     {
@@ -18901,7 +18922,7 @@
         "full_name": "aureuserp/aureuserp",
         "stars": 12594,
         "forks": 688,
-        "open_issues": 215,
+        "open_issues": 213,
         "language": "PHP",
         "license": "MIT",
         "topics": [
