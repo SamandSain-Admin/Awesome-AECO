@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "week": "2026-W53",
- "generated_at": "2026-12-31T06:17:18Z",
+ "generated_at": "2026-12-31T06:18:24Z",
  "entries": {
   "3d-city-database": {
    "name": "3D City Database",
@@ -228,7 +228,7 @@
   "awesome-gis": {
    "name": "Awesome GIS",
    "category": "GIS & Mapping",
-   "stars": 5681,
+   "stars": 5682,
    "archived": false
   },
   "bac0": {
@@ -1953,6 +1953,12 @@
    "stars": 3630,
    "archived": false
   },
+  "order-split-supplier-price-check": {
+   "name": "Order Split Supplier Price Check",
+   "category": "Cost Estimation & Quantity Takeoff",
+   "stars": null,
+   "archived": false
+  },
   "osgearth": {
    "name": "osgEarth",
    "category": "GIS & Mapping",
@@ -2046,7 +2052,7 @@
   "playcanvas": {
    "name": "PlayCanvas",
    "category": "Digital Twins",
-   "stars": 17665,
+   "stars": 17666,
    "archived": false
   },
   "plumbset": {
@@ -2154,7 +2160,7 @@
   "pyrevit": {
    "name": "pyRevit",
    "category": "Revit Plugins & Extensions",
-   "stars": 2169,
+   "stars": 2170,
    "archived": false
   },
   "pyswmm": {
