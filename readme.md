@@ -1795,6 +1795,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Calculates shower wall and floor tile quantities from dimensions, openings, waste allowance and carton coverage. Compares measured area with the area billed in two installation quotes.
   *Website: [bathbudgetlab.com](https://bathbudgetlab.com/cost-to-tile-a-shower/)*
 
+- **Order Split Supplier Price Check**
+  Free browser calculator for estimators comparing material quotes by unit price and whole boxes before freight. For 1,500 flooring screws starting with no stock, switching from $25 per 500 to $19 per 400 cuts the unit price by 5% but raises the bill from $75 to $76, leaving 100 screws over.
+  *Website: [order-split.prodbysilky.chatgpt.site](https://order-split.prodbysilky.chatgpt.site/price-check/)*
+
 ## Open-Source ERP & Business Operations
 
 - **ERPNext**
