@@ -1,11 +1,11 @@
 {
   "schema_version": 3,
   "tool_schema": "https://awesome-aeco.org/schemas/tool/v0.1.json",
-  "generated_at": "2027-01-01T06:08:39Z",
+  "generated_at": "2027-01-01T06:10:20Z",
   "source": "https://github.com/awesome-aeco/Awesome-AECO/blob/main/readme.md",
   "license": "CC-BY-4.0",
   "stats": {
-    "total_entries": 473,
+    "total_entries": 474,
     "categories": 18,
     "github_repos": 379,
     "enriched_repos": 379,
@@ -2808,8 +2808,8 @@
         "homepage": "https://nuance-dev.github.io/muestro/",
         "license_url": "https://github.com/nuance-dev/muestro/blob/main/LICENSE",
         "error": null,
-        "stars_prev": null,
-        "stars_delta": null
+        "stars_prev": 0,
+        "stars_delta": 0
       },
       "license": "MIT",
       "license_spdx": "MIT",
@@ -2817,7 +2817,7 @@
       "license_note": null,
       "license_source": "github",
       "profile": null,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "freecad",
@@ -3176,7 +3176,7 @@
         "full_name": "ChanMeng666/archlang",
         "stars": 496,
         "forks": 53,
-        "open_issues": 12,
+        "open_issues": 13,
         "language": "TypeScript",
         "license": "MIT",
         "topics": [
@@ -3202,7 +3202,7 @@
           "typescript"
         ],
         "archived": false,
-        "pushed_at": "2027-01-01T06:08:01Z",
+        "pushed_at": "2027-01-01T06:09:23Z",
         "default_branch": "main",
         "homepage": "https://archlang.uk/",
         "license_url": "https://github.com/ChanMeng666/archlang/blob/main/LICENSE",
@@ -18956,6 +18956,27 @@
       "license_source": null,
       "profile": null,
       "is_new": false
+    },
+    {
+      "id": "drywall-calculator",
+      "name": "Drywall Calculator",
+      "category": "Cost Estimation & Quantity Takeoff",
+      "description": "Free browser estimator for drywall quantity takeoff: from room dimensions, wall height and door/window openings it calculates sheets by size, joint compound, tape, screws, corner bead, primer, paint, framing, board weight and total cost, with waste, finish level, labor and tax inputs.",
+      "website": "https://drywallcalculator.site",
+      "github_url": null,
+      "github_repo": null,
+      "github_subpath": null,
+      "tags": [
+        "Cost/BOQ"
+      ],
+      "github": null,
+      "license": null,
+      "license_spdx": null,
+      "license_url": null,
+      "license_note": null,
+      "license_source": null,
+      "profile": null,
+      "is_new": true
     },
     {
       "id": "erpnext",

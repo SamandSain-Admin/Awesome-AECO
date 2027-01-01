@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "week": "2026-W53",
- "generated_at": "2027-01-01T06:08:39Z",
+ "generated_at": "2027-01-01T06:10:20Z",
  "entries": {
   "3d-city-database": {
    "name": "3D City Database",
@@ -829,6 +829,12 @@
    "name": "DroneDB",
    "category": "GIS & Mapping",
    "stars": 293,
+   "archived": false
+  },
+  "drywall-calculator": {
+   "name": "Drywall Calculator",
+   "category": "Cost Estimation & Quantity Takeoff",
+   "stars": null,
    "archived": false
   },
   "dwg-plotter": {
